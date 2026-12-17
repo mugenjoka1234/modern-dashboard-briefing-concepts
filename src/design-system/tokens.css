@@ -1,0 +1,131 @@
+/*
+  Dashboard Design Tokens
+  Source: cx-products/src/styles/colors.ts + theme.ts
+  Adapted for Tailwind v4 @theme syntax.
+  Private preset (@gdcorp-commerce/tailwind-preset) is not used —
+  values are registered directly as CSS custom properties.
+*/
+
+@theme {
+  /* ── Typography ── */
+  --font-sans: gdsherpa, Helvetica, Arial, sans-serif;
+  --font-serif: brand-sage, Iowan Old Style, Baskerville, Times New Roman, serif;
+  --font-mono: Menlo, monospace;
+
+  /* ── Font sizes ── */
+  --text-2xs:  0.625rem;   /* 10px */
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.875rem;   /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg:   1.125rem;   /* 18px */
+  --text-xl:   1.25rem;    /* 20px */
+  --text-2xl:  1.5rem;     /* 24px */
+  --text-3xl:  2rem;       /* 32px */
+  --text-4xl:  2.25rem;    /* 36px */
+  --text-5xl:  3rem;       /* 48px */
+
+  /* ── Font weights ── */
+  --font-weight-normal:    400;
+  --font-weight-medium:    500;
+  --font-weight-semibold:  600;
+  --font-weight-bold:      700;
+  --font-weight-extrabold: 800;
+  --font-weight-black:     900;
+
+  /* ── Border radius ── */
+  --radius-none: 0px;
+  --radius-sm:   2px;
+  --radius-md:   4px;
+  --radius-DEFAULT: 4px;
+  --radius-lg:   6px;
+  --radius-xl:   8px;
+  --radius-2xl:  16px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-none:    0 0 #0000;
+  --shadow-DEFAULT: 0px 1px 2px rgba(17, 17, 17, 0.15);
+  --shadow-border:  inset 0px -1px 0px #E3E9F0;
+  --shadow-focus:   rgb(0 0 0 / 0%) 0px 0px 0px 0px,
+                    rgb(17 171 255 / 36%) 0px 0px 0px 4px,
+                    rgb(0 0 0 / 12%) 0px 1px 1px 0px,
+                    rgb(60 66 87 / 16%) 0px 0px 0px 1px;
+
+  /* ── Semantic / intent colors ── */
+  --color-brand-primary:   #09757a;   /* brand teal (dark) — buttons, links */
+  --color-brand-secondary: #00a4a6;   /* brand teal (mid) — hover, focus */
+  --color-brand-checked:   #1bdbdb;   /* brand teal (light) — checked states */
+
+  --color-brand-text:       #111111;
+  --color-brand-label:      #767676;
+  --color-brand-passive:    #767676;
+  --color-brand-disabled:   rgba(17, 17, 17, 0.4);
+
+  --color-brand-bg:         #f1f1f1;
+  --color-brand-white:      #ffffff;
+  --color-brand-black:      #111111;
+
+  --color-brand-border:       #e8eaeb;
+  --color-brand-input-border: #d4dbe0;
+  --color-brand-notice:       #d8efef;
+  --color-brand-notice-border:#00a4a6;
+
+  --color-brand-danger:  #db1802;
+  --color-brand-success: #00a63f;
+  --color-brand-warning: #fed317;
+
+  /* ── Chrome (neutral gray) scale ── */
+  --color-chrome-100: #f5f7f8;
+  --color-chrome-200: #f4f8fc;
+  --color-chrome-300: #e8eaeb;
+  --color-chrome-400: #d4dbe0;
+  --color-chrome-500: #bac0c3;
+  --color-chrome-600: #cfd4d6;
+  --color-chrome-700: #aab7c2;
+
+  /* ── Gray scale ── */
+  --color-brand-gray-100: #f5f5f5;
+  --color-brand-gray-200: #d6d6d6;
+  --color-brand-gray-300: #afafaf;
+  --color-brand-gray-400: #767676;
+  --color-brand-gray-500: #5e5e5e;
+  --color-brand-gray-600: #444444;
+  --color-brand-gray-700: #2b2b2b;
+  --color-brand-gray-800: #1C384E;
+
+  /* ── Teal scale ── */
+  --color-teal-100: #d8efef;
+  --color-teal-200: #a6fff8;
+  --color-teal-300: #61edea;
+  --color-teal-400: #1bdbdb;
+  --color-teal-500: #00a4a6;
+  --color-teal-600: #09757a;
+  --color-teal-700: #004249;
+
+  /* ── Red scale ── */
+  --color-brand-red-100: #fadcd9;
+  --color-brand-red-200: #ffbbbb;
+  --color-brand-red-300: #fd341d;
+  --color-brand-red-400: #db1802;
+  --color-brand-red-500: #ae1302;
+  --color-brand-red-600: #850f01;
+  --color-brand-red-700: #600801;
+
+  /* ── Green scale ── */
+  --color-brand-green-100: #d9f2e2;
+  --color-brand-green-200: #9fffb8;
+  --color-brand-green-300: #00e356;
+  --color-brand-green-400: #00a63f;
+  --color-brand-green-500: #00782e;
+  --color-brand-green-600: #004f1e;
+  --color-brand-green-700: #003a15;
+
+  /* ── Yellow scale ── */
+  --color-brand-yellow-100: #fffae3;
+  --color-brand-yellow-200: #ffeea9;
+  --color-brand-yellow-300: #fedc45;
+  --color-brand-yellow-400: #fed317;
+  --color-brand-yellow-500: #eab303;
+  --color-brand-yellow-600: #d19500;
+  --color-brand-yellow-700: #aa6d00;
+}

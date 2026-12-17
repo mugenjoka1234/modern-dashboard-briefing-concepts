@@ -1,0 +1,162 @@
+@import "tailwindcss";
+@import "./design-system/tokens.css";
+
+/* ── Base resets ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100dvh;
+  font-family: gdsherpa, Helvetica, Arial, sans-serif;
+  color: #111111;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Prose: markdown document styling ── */
+.prose {
+  font-family: gdsherpa, Helvetica, Arial, sans-serif;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: #111111;
+}
+.prose h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.5rem;
+  color: #111111;
+}
+.prose h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 2.5rem 0 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e8eaeb;
+  color: #111111;
+}
+.prose h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 1.75rem 0 0.5rem;
+  color: #111111;
+}
+.prose p {
+  margin: 0 0 1rem;
+}
+.prose p + h2, .prose ul + h2, .prose table + h2, .prose hr + h2 {
+  margin-top: 2.5rem;
+}
+.prose strong {
+  font-weight: 700;
+}
+.prose em {
+  font-style: italic;
+}
+.prose a {
+  color: #09757a;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.prose a:hover {
+  color: #004249;
+}
+.prose ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin: 0 0 1rem;
+}
+.prose ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin: 0 0 1rem;
+}
+.prose li {
+  margin-bottom: 0.3rem;
+}
+.prose li > p {
+  margin: 0;
+}
+.prose hr {
+  border: none;
+  border-top: 1px solid #e8eaeb;
+  margin: 2rem 0;
+}
+.prose blockquote {
+  border-left: 3px solid #09757a;
+  margin: 1rem 0;
+  padding: 0.25rem 0 0.25rem 1rem;
+  color: #5e5e5e;
+}
+.prose code {
+  font-family: Menlo, monospace;
+  font-size: 0.8125rem;
+  background: #f5f7f8;
+  border: 1px solid #e8eaeb;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+.prose pre {
+  background: #f5f7f8;
+  border: 1px solid #e8eaeb;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  overflow-x: auto;
+  margin: 0 0 1.25rem;
+}
+.prose pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+/* Tables */
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  margin: 0 0 1.5rem;
+}
+.prose thead tr {
+  background: #f5f7f8;
+}
+.prose th {
+  padding: 0.6rem 0.875rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  border: 1px solid #e8eaeb;
+  color: #444444;
+}
+.prose td {
+  padding: 0.6rem 0.875rem;
+  border: 1px solid #e8eaeb;
+  vertical-align: top;
+}
+.prose tbody tr:nth-child(even) {
+  background: #f5f7f8;
+}
+
+/* ── Prose inside accordion panels — tighter than page-level prose ── */
+.prose-section { font-size: 0.875rem; }
+.prose-section h2 { display: none; } /* heading already rendered as accordion trigger */
+.prose-section h3 { font-size: 0.9375rem; font-weight: 600; margin: 1.25rem 0 0.4rem; }
+.prose-section p { margin: 0 0 0.75rem; }
+.prose-section ul, .prose-section ol { margin: 0 0 0.75rem; }
+.prose-section table { font-size: 0.8125rem; }
+.prose-section th { padding: 0.45rem 0.75rem; }
+.prose-section td { padding: 0.45rem 0.75rem; }
+
+/* ── Scrollbar hide utility ── */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

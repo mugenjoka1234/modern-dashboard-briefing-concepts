@@ -1,15 +1,13 @@
 /*
   Dashboard Design Tokens
-  Source: cx-products/src/styles/colors.ts + theme.ts
   Adapted for Tailwind v4 @theme syntax.
-  Private preset (@gdcorp-commerce/tailwind-preset) is not used —
-  values are registered directly as CSS custom properties.
+  Values are registered directly as CSS custom properties.
 */
 
 @theme {
   /* ── Typography ── */
-  --font-sans: gdsherpa, Helvetica, Arial, sans-serif;
-  --font-serif: brand-sage, Iowan Old Style, Baskerville, Times New Roman, serif;
+  --font-sans: Helvetica, Arial, sans-serif;
+  --font-serif: Iowan Old Style, Baskerville, Times New Roman, serif;
   --font-mono: Menlo, monospace;
 
   /* ── Font sizes ── */

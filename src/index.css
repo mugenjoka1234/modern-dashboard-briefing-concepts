@@ -11,7 +11,7 @@ html, body, #root {
   padding: 0;
   width: 100%;
   min-height: 100dvh;
-  font-family: gdsherpa, Helvetica, Arial, sans-serif;
+  font-family: Helvetica, Arial, sans-serif;
   color: #111111;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -19,7 +19,7 @@ html, body, #root {
 
 /* ── Prose: markdown document styling ── */
 .prose {
-  font-family: gdsherpa, Helvetica, Arial, sans-serif;
+  font-family: Helvetica, Arial, sans-serif;
   font-size: 0.9375rem;
   line-height: 1.75;
   color: #111111;

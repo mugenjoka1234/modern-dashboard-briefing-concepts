@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   // './' = relative asset paths — works at any deployment subdirectory
-  // including GitHub Pages Actions deployments (upgraded-barnacle-*.pages.github.io)
+  // including GitHub Pages project sites
   base: './',
   plugins: [react(), tailwindcss()],
   // @ts-expect-error vitest type augmentation not compatible with Vite 8 bundled rolldown

@@ -88,9 +88,9 @@ const theme = {
     black: 900,
   },
   font: {
-    sans: 'gdsherpa, Helvetica, Arial, sans-serif',
+    sans: 'Helvetica, Arial, sans-serif',
     serif:
-      'gd sage, Iowan Old Style, Apple Garamond, Baskerville, Times New Roman, Droid Serif, Times, Source Serif Pro, serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol',
+      'Iowan Old Style, Apple Garamond, Baskerville, Times New Roman, Droid Serif, Times, Source Serif Pro, serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol',
     monospace: 'Menlo, monospace',
   },
   space,
